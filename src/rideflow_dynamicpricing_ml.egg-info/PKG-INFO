@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: rideflow-dynamicpricing-ml
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: ipykernel>=7.2.0
+Requires-Dist: kaggle>=2.1.0
+Requires-Dist: kagglehub>=1.0.1
+Requires-Dist: pandas>=3.0.2
+Requires-Dist: seaborn>=0.13.2
